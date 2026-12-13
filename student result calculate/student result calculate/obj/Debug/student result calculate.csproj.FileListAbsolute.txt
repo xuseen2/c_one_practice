@@ -1,0 +1,11 @@
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\bin\Debug\student result calculate.exe.config
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\bin\Debug\student result calculate.exe
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\bin\Debug\student result calculate.pdb
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student_result_calculate.Form1.resources
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student_result_calculate.Properties.Resources.resources
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.csproj.GenerateResource.cache
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.exe
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.pdb
+C:\Users\hp\OneDrive\Desktop\fat color\student result calculate\student result calculate\obj\Debug\student result calculate.exe.config

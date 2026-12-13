@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30E65BB6-95AF-40A2-82F8-93D7CC81CD53}|student result calculate\\student result calculate.csproj|C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\student result calculate\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30E65BB6-95AF-40A2-82F8-93D7CC81CD53}|student result calculate\\student result calculate.csproj|solutionrelative:student result calculate\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30E65BB6-95AF-40A2-82F8-93D7CC81CD53}|student result calculate\\student result calculate.csproj|c:\\users\\hp\\onedrive\\desktop\\fat color\\student result calculate\\student result calculate\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{30E65BB6-95AF-40A2-82F8-93D7CC81CD53}|student result calculate\\student result calculate.csproj|solutionrelative:student result calculate\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\student result calculate\\Form1.cs",
+              "RelativeDocumentMoniker": "student result calculate\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\student result calculate\\Form1.cs",
+              "RelativeToolTip": "student result calculate\\Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwDsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T12:15:17.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\student result calculate\\Form1.cs",
+              "RelativeDocumentMoniker": "student result calculate\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Desktop\\fat color\\student result calculate\\student result calculate\\Form1.cs [Design]",
+              "RelativeToolTip": "student result calculate\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T12:10:54.728Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
