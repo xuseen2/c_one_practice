@@ -1,0 +1,11 @@
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\bin\Debug\Acount Bank.exe.config
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\bin\Debug\Acount Bank.exe
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\bin\Debug\Acount Bank.pdb
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.csproj.AssemblyReference.cache
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount_Bank.Form1.resources
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount_Bank.Properties.Resources.resources
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.csproj.GenerateResource.cache
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.csproj.CoreCompileInputs.cache
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.exe
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.pdb
+C:\Users\hp\OneDrive\Desktop\c#\Acount Bank\Acount Bank\obj\Debug\Acount Bank.exe.config
